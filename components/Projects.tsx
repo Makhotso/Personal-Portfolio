@@ -142,7 +142,7 @@ const Projects: React.FC = () => {
                          Saving to: ‘Thato_Mphahlele_CV.pdf’
                       </div>
                       <div className="text-green-400 mt-2">
-                         100% [==================================================>] 2.4MB --.-KB/s    in 0.04s
+                         100% [==================================================] 2.4MB --.-KB/s    in 0.04s
                       </div>
                    </div>
 
